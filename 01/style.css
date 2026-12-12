@@ -1,0 +1,265 @@
+
+/* ===== พื้นฐาน ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef2ff;
+    color: #1f2937;
+}
+
+/* ===== เมนู (Id Selector + Descendant Selector) ===== */
+#topNav {
+    background-color: #1e3a8a;
+    padding: 14px;
+    text-align: center;
+}
+
+#topNav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 14px;
+    font-weight: bold;
+}
+
+/* ===== ส่วนหัวและเกี่ยวกับฉัน ===== */
+#hero {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    background-color: #ffffff;
+    color: #1f2937;
+    width: 80%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    border: 2px solid #c7d2fe;
+}
+
+/* Position: relative + absolute */
+#avatarBox {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    flex-shrink: 0;
+    margin-top: 5px;
+}
+
+/* รูปโปรไฟล์สี่เหลี่ยม */
+#avatar {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 4px solid #1e3a8a;
+    background-color: #f3f4f6;
+}
+
+/* ป้ายสถานะ */
+#statusBadge {
+    position: absolute;
+    bottom: -10px;
+    left: 10px;
+    background-color: #22c55e;
+    color: #ffffff;
+    padding: 4px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* ข้อมูลด้านข้างรูป */
+#intro {
+    flex: 1;
+    min-width: 0;
+}
+
+#fullName {
+    font-size: 32px;
+    color: #1e3a8a;
+    margin: 0 0 5px;
+}
+
+#jobTitle {
+    font-size: 20px;
+    color: #64748b;
+    font-weight: bold;
+    margin: 5px 0 20px;
+}
+
+#intro h2 {
+    color: #1e3a8a;
+    border-bottom: 2px solid #c7d2fe;
+    padding-bottom: 8px;
+    margin-top: 15px;
+}
+
+#intro p {
+    line-height: 1.7;
+}
+
+#intro li {
+    margin-bottom: 8px;
+}
+
+/* ===== กล่องเนื้อหา (Class Selector) ===== */
+.box {
+    background-color: #ffffff;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid #c7d2fe;
+    border-bottom: 5px solid #1e3a8a;
+    border-radius: 10px;
+}
+
+.box h2 {
+    color: #1e3a8a;
+}
+
+/* ===== ทักษะ ===== */
+.bar {
+    background-color: #e5e7eb;
+    border-radius: 10px;
+    height: 20px;
+    margin-bottom: 15px;
+}
+
+.fill {
+    height: 20px;
+    border-radius: 10px;
+}
+
+
+.css,.html,.js {
+    background-color: #3b82f6;
+}
+
+
+
+
+/* ===== โปรเจกต์ ===== */
+.project {
+    border: 2px solid #c7d2fe;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+  
+    background-color: #fafafa;
+}
+
+.project img {
+    width: 300px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.project h3 {
+    color: #1e3a8a;
+}
+
+.tag {
+    color: #ffffff;
+    padding: 3px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ===== ปุ่มติดต่อ ===== */
+#ctaBox {
+    text-align: center;
+    margin: 30px 0;
+}
+
+#ctaBtn {
+    display: inline-block;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 14px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Position: fixed */
+#toTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    text-align: center;
+    border-radius: 50%;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 22px;
+}
+
+/* ===== ฟอร์มติดต่อ ===== */
+#contactForm label {
+    display: block;
+    font-weight: bold;
+    color: #1e3a8a;
+    margin-top: 12px;
+}
+
+/* Attribute Selector */
+input[type="text"],
+input[type="number"] {
+    border: 2px solid #c7d2fe;
+    padding: 8px;
+    border-radius: 6px;
+    width: 90%;
+    font-size: 16px;
+}
+
+/* Multiple Selector */
+select, textarea {
+    border: 2px solid #c7d2fe;
+    padding: 8px;
+    border-radius: 6px;
+    width: 90%;
+    font-size: 16px;
+}
+
+.error {
+    color: #ef4444;
+    font-size: 14px;
+}
+
+#submitBtn {
+    margin-top: 20px;
+    width: 90%;
+    padding: 12px;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ===== รูปหน้าติดต่อ ===== */
+#contactImg {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 4px solid #1e3a8a;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #1e3a8a;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+

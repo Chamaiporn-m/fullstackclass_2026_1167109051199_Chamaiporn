@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อ - ชไมพร โมฬีชาติ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="topNav">
+        <a href="index.html">หน้าประวัติ</a>
+        <a href="contact.html">ติดต่อ</a>
+    </div>
+
+    <div class="box" style="text-align:center;">
+        <img id="contactImg" src="Profile.jpg" alt="รูปโปรไฟล์">
+        <h2>ติดต่อฉัน</h2>
+        <p>กรุณากรอกข้อมูลให้ครบถ้วน แล้วกดส่งข้อความ</p>
+    </div>
+
+    <div class="box">
+        <form id="contactForm">
+
+            <label>ชื่อ-นามสกุล</label><br>
+            <input type="text" id="fullname" placeholder="เช่น ชไมพร โมฬีชาติ"><br>
+            <span class="error" id="err-fullname"></span><br>
+
+            <label>อีเมล</label><br>
+            <input type="text" id="email" placeholder="example@mail.com"><br>
+            <span class="error" id="err-email"></span><br>
+
+            <label>เบอร์โทรศัพท์</label><br>
+            <input type="text" id="phone" placeholder="0812345678"><br>
+            <span class="error" id="err-phone"></span><br>
+
+            <label>อายุ</label><br>
+            <input type="number" id="age" placeholder="เช่น 20"><br>
+            <span class="error" id="err-age"></span><br>
+
+            <label>ข้อความ</label><br>
+            <textarea id="message" rows="5"
+                placeholder="พิมพ์ข้อความ (อย่างน้อย 10 ตัวอักษร)"></textarea><br>
+            <span class="error" id="err-message"></span><br>
+
+            <button type="button" id="submitBtn" onclick="checkForm()">
+                ส่งข้อความ
+            </button>
+
+        </form>
+    </div>
+
+    <script src="contact.js"></script>
+
+</body>
+</html>

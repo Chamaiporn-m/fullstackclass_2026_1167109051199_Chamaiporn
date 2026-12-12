@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - ชไมพร โมฬีชาติ</title>
+
+    <!-- External Style -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal Style -->
+    <style>
+        /* Multiple Selector */
+        h3,
+        li {
+            font-size: 18px;
+        }
+
+        /* Descendant Selector */
+        div p {
+            font-size: 17px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- เมนูนำทาง -->
+    <div id="topNav">
+        <a href="index.html">หน้าประวัติ</a>
+        
+        <a href="contact.html">ติดต่อ</a>
+    </div>
+
+    <!-- ส่วนหัวและเกี่ยวกับฉัน -->
+    <div id="hero">
+        <div id="avatarBox">
+            <img id="avatar" src="Profile.jpg" alt="รูปโปรไฟล์">
+        </div>
+
+        <div id="intro">
+            <h1 id="fullName">Chamaiporn Moleechat</h1>
+            <p id="jobTitle">Computer Science Student</p>
+
+
+
+            <ul>
+                <li>Email: Chamaiporn@gmail.com</li>
+                <li>Phone: 081-234-5678</li>
+                <li>Address: Khon Kaen</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="box">
+        <h2>เกี่ยวกับฉัน (About Me)</h2>
+        <hr>
+        <p>
+            นักศึกษาสาขาวิทยาการคอมพิวเตอร์ มีความสนใจด้านเทคโนโลยี
+            และการพัฒนาเว็บไซต์ กำลังเรียนรู้ HTML, CSS และ JavaScript
+            พร้อมพัฒนาทักษะและเรียนรู้สิ่งใหม่ ๆ อย่างต่อเนื่อง
+        </p>
+    </div>
+    <!-- การศึกษา -->
+    <div class="box">
+        <h2>การศึกษา (Education)</h2>
+        <hr>
+        <h3>Bachelor of Science in Computer Science</h3>
+        <p>Rajamangala University of Technology Thanyaburi | 2023 - Present</p>
+    </div>
+
+    <!-- ทักษะ -->
+    <div class="box" id="skills">
+        <h2>ทักษะ (Skills)</h2>
+        <hr>
+        <p>SQL / Database - 50%</p>
+        <div class="bar">
+            <div class="fill html" style="width: 50%;"></div>
+        </div>
+
+        <p>UX/UI Design (Figma) - 75%</p>
+        <div class="bar">
+        <div class="fill css" style="width: 75%;"></div>
+
+        </div>
+
+        <p>HTML - 55%</p>
+        <div class="bar">
+        <div class="fill html" style="width:55%"></div>
+        </div>
+
+        <p>CSS - 60%</p>
+        <div class="bar">
+        <div class="fill css" style="width:60%"></div>
+        </div>
+
+        <p>JavaScript - 50%</p>
+        <div class="bar">
+                <div class="fill js" style="width:50%"></div>
+        </div>
+
+    </div>
+
+
+        <!-- โปรเจกต์ -->
+        <div class="box" id="projects">
+            <h2>โปรเจกต์ (Projects)</h2>
+
+
+            <div class="project">
+                <h3>1. ระบบจองคิวโรงพยาบาล (Hospital Queue Booking System)</h3>
+                <hr>
+                <p>
+                    วิเคราะห์และออกแบบระบบจองคิวโรงพยาบาล
+                    ที่ช่วยให้ผู้ใช้งานสามารถจองคิวเข้ารับบริการ
+                    และตรวจสอบจำนวนคิวที่ต้องรอก่อนได้
+                    พร้อมออกแบบหน้าจอและประสบการณ์การใช้งาน
+                    (UX/UI) ด้วยโปรแกรม Figma
+                </p>
+                <span class="tag html">System Analysis</span>
+                <span class="tag css">UX/UI Design</span>
+                <span class="tag js">Figma</span>
+            </div>
+
+
+            <div class="project">
+                <h3>2. ระบบบริหารจัดการน้ำและไฟฟ้าภายในมหาวิทยาลัย</h3>
+                <hr>
+                <p>
+                    ศึกษาและวิเคราะห์ความต้องการของระบบบริหารจัดการน้ำและไฟฟ้า
+                    ภายในมหาวิทยาลัย พร้อมออกแบบระบบและฐานข้อมูล
+                    เพื่อใช้เป็นแนวทางในการจัดเก็บและบริหารจัดการข้อมูลการใช้น้ำและไฟฟ้า
+                </p>
+                <span class="tag html">System Analysis</span>
+                <span class="tag css">Database Design</span>
+            </div>
+
+
+            <div class="project">
+                <h3>3. ระบบสั่งซื้อวัสดุก่อสร้างและงานช่างออนไลน์</h3>
+                <hr>
+                <p>
+                    พัฒนาเว็บไซต์สำหรับสั่งซื้อวัสดุก่อสร้างและอุปกรณ์งานช่าง
+                    โดยลูกค้าสามารถค้นหาสินค้า เลือกซื้อสินค้า เพิ่มลงตะกร้า
+                    และยืนยันคำสั่งซื้อได้ ส่วนพนักงานสามารถจัดการข้อมูลสินค้า
+                    ตรวจสอบสต็อก และจัดการคำสั่งซื้อผ่านระบบได้
+                </p>
+                <span class="tag html">HTML</span>
+                <span class="tag css">CSS</span>
+                <span class="tag js">JavaScript</span>
+                <span class="tag git">MySQL</span>
+            </div>
+
+            <div class="project">
+                <h3>4. CalMe - Health and Fitness Application</h3>
+                <hr>
+                <p>
+                    โครงงานพัฒนาแอปพลิเคชันดูแลสุขภาพและควบคุมน้ำหนัก
+                    ช่วยติดตามการรับประทานอาหารและแคลอรี คำนวณค่าพลังงาน
+                    วางแผนการออกกำลังกาย และมี AI Coach ให้คำแนะนำ
+                    และกำลังใจในการดูแลสุขภาพ
+                </p>
+                <span class="tag html">Flutter</span>
+                <span class="tag css">Dart</span>
+                <span class="tag js">Firebase</span>
+                <p style="color: #0cb530;"><b>สถานะ:</b> อยู่ระหว่างพัฒนา</p>
+            </div>
+
+
+        </div>
+
+
+        <div id="ctaBox">
+            <a id="ctaBtn" href="contact.html">ติดต่อฉัน >> </a>
+        </div>
+
+       
+</body>
+
+</html>
