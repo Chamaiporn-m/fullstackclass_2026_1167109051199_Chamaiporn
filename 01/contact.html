@@ -6,53 +6,117 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ติดต่อ - ชไมพร โมฬีชาติ</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div id="topNav">
-        <a href="index.html">หน้าประวัติ</a>
-        <a href="contact.html">ติดต่อ</a>
-    </div>
+    <!-- เมนูนำทาง -->
+    <header>
+        <nav id="topNav">
+            <a class="logo" href="index.html">&lt;/&gt; My Resume</a>
 
-    <div class="box" style="text-align:center;">
-        <img id="contactImg" src="Profile.jpg" alt="รูปโปรไฟล์">
-        <h2>ติดต่อฉัน</h2>
-        <p>กรุณากรอกข้อมูลให้ครบถ้วน แล้วกดส่งข้อความ</p>
-    </div>
+            <div class="nav-links">
+                <a href="index.html">หน้าประวัติ</a>
+                <a href="contact.html">ติดต่อ</a>
+            </div>
 
-    <div class="box">
-        <form id="contactForm">
+            <button id="themeToggle" onclick="toggleTheme()">☾</button>
+        </nav>
+    </header>
 
-            <label>ชื่อ-นามสกุล</label><br>
-            <input type="text" id="fullname" placeholder="เช่น ชไมพร โมฬีชาติ"><br>
-            <span class="error" id="err-fullname"></span><br>
+    <main class="contact-page">
 
-            <label>อีเมล</label><br>
-            <input type="text" id="email" placeholder="example@mail.com"><br>
-            <span class="error" id="err-email"></span><br>
+        <!-- ส่วนหัว -->
+        <div class="contact-heading">
+            <p class="eyebrow">GET IN TOUCH</p>
 
-            <label>เบอร์โทรศัพท์</label><br>
-            <input type="text" id="phone" placeholder="0812345678"><br>
-            <span class="error" id="err-phone"></span><br>
+            <h1>ติดต่อฉัน</h1>
+            <img id="contactImg" src="Profile.jpg"
+                 alt="รูปโปรไฟล์"
+                 onerror="this.style.display='none';">
+                 <p>
+                หากมีข้อสงสัยหรือต้องการติดต่อ
+                สามารถกรอกแบบฟอร์มด้านล่างได้เลยค่ะ
+            </p>
+        </div>
 
-            <label>อายุ</label><br>
-            <input type="number" id="age" placeholder="เช่น 20"><br>
-            <span class="error" id="err-age"></span><br>
+        <!-- แบบฟอร์ม -->
+        <div class="contact-form-box">
 
-            <label>ข้อความ</label><br>
-            <textarea id="message" rows="5"
-                placeholder="พิมพ์ข้อความ (อย่างน้อย 10 ตัวอักษร)"></textarea><br>
-            <span class="error" id="err-message"></span><br>
+            <h2>ส่งข้อความถึงฉัน</h2>
 
-            <button type="button" id="submitBtn" onclick="checkForm()">
-                ส่งข้อความ
-            </button>
+            <p class="form-description">
+                กรุณากรอกข้อมูลให้ครบถ้วน
+            </p>
 
-        </form>
-    </div>
+            <form id="contactForm">
 
+                <div class="form-group">
+                    <label for="fullname">ชื่อ-นามสกุล</label>
+
+                    <input type="text" id="fullname"
+                        placeholder="เช่น ชไมพร โมฬีชาติ">
+
+                    <span class="error" id="err-fullname"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">อีเมล</label>
+
+                    <input type="text" id="email"
+                        placeholder="example@mail.com">
+
+                    <span class="error" id="err-email"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">เบอร์โทรศัพท์</label>
+
+                    <input type="text" id="phone"
+                        placeholder="0812345678">
+
+                    <span class="error" id="err-phone"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">อายุ</label>
+
+                    <input type="number" id="age"
+                        placeholder="เช่น 20">
+
+                    <span class="error" id="err-age"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">ข้อความ</label>
+
+                    <textarea id="message" rows="5"
+                        placeholder="พิมพ์ข้อความ (อย่างน้อย 10 ตัวอักษร)"></textarea>
+
+                    <span class="error" id="err-message"></span>
+                </div>
+
+                <button type="button" id="submitBtn" onclick="checkForm()">
+                    ส่งข้อความ →
+                </button>
+
+            </form>
+
+        </div>
+
+        <a class="back-link" href="index.html">
+            ← กลับไปหน้าประวัติ
+        </a>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Chamaiporn Moleechat | Resume & Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
     <script src="contact.js"></script>
 
 </body>
